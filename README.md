@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I’m Al Amine
 
-<!--
-**al-amine-dev/al-amine-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I study Computer Science and AI at Teesside University and have a diploma in Computing. My background includes programming, IT support volunteering, and work experience with digital apps.
 
-Here are some ideas to get you started:
+## Current focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m building on my programming skills through my degree. I’m interested in how software is designed and how to make it easier for people to use.
+
+## Experience
+
+My IT support volunteering gave me experience helping people with technology. It showed me how important it is to understand the problem first and explain the next step clearly. I’ve also gained work experience with digital apps, which gave me another perspective on how people use software day to day.
+
+## Next steps
+
+I’d like to build a small project I can share here, document how it works, and ask a classmate for feedback. I’d also like to connect with other computing students to see how they approach similar projects.
